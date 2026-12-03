@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102843" />
+    <meta
+      name="description"
+      content="Uniformes personalizados e brindes que levam a sua marca mais longe. Peça um orçamento com a HOOP Brindes e Uniformes."
+    />
+    <title>HOOP | Sua marca em todo lugar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- CONFIGURAÇÃO: veja o objeto CONFIG no final do arquivo para ativar o envio do formulário. -->
+    <header class="nav-wrap" id="topo">
+      <nav class="nav container" aria-label="Navegação principal">
+        <a class="brand" href="#topo" aria-label="HOOP - início"
+          ><img src="assets/hoop-logo-dark.png" alt="HOOP Brindes e Uniformes"
+        /></a>
+        <div class="nav-links" id="navLinks">
+          <a href="#sobre">SOBRE</a>
+          <a href="#personalizacoes">PRODUTOS</a>
+          <a href="#servicos">SERVIÇOS</a>
+          <a href="#diferenciais">POR QUE HOOP</a>
+          <a href="#processo"> COMO FUNCIONA </a>
+          <a href="#contato">CONTATO</a>
+        </div>
+        <a class="btn" href="#contato"
+          >Pedir orçamento <span aria-hidden="true">↗</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          id="menuToggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow">HOOP / Brindes & Uniformes</div>
+            <h1 id="heroTitle">
+              Sua marca<span class="accent"> em todo lugar</span>
+            </h1>
+            <p>
+              Uniformes e brindes personalizados que transformam a identidade da
+              sua empresa em presença de verdade.
+            </p>
+            <div class="hero-actions">
+              <a href="#contato" class="btn"
+                >Quero personalizar
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M7 5h12v12" />
+                </svg>
+              </a>
+              <span class="hero-note">Sua ideia merece sair do papel.</span>
+            </div>
+          </div>
+        </div>
+        <div class="container hero-bottom">
+          <div class="scroll-indicator">
+            <i></i><span>Role para descobrir</span>
+          </div>
+          <span>Feito para representar sua marca</span>
+        </div>
+      </section>
+      <div
+        class="ticker"
+        aria-label="Uniformes, brindes, personalização, identidade"
+      >
+        <div class="ticker-track" aria-hidden="true">
+          <span
+            >UNIFORMES PERSONALIZADOS <b>✳</b> BRINDES CORPORATIVOS <b>✳</b> SUA
+            MARCA MAIS LONGE <b>✳</b> IDENTIDADE EM CADA DETALHE <b>✳</b></span
+          ><span
+            >UNIFORMES PERSONALIZADOS <b>✳</b> BRINDES CORPORATIVOS <b>✳</b> SUA
+            MARCA MAIS LONGE <b>✳</b> IDENTIDADE EM CADA DETALHE <b>✳</b></span
+          >
+        </div>
+      </div>
+
+      <!-- As seções sticky se sobrepõem no scroll (desative em CSS para usar layout normal). -->
+      <div class="sticky-story" aria-label="Conheça o universo HOOP">
+        <section class="story-panel">
+          <div class="container story-layout">
+            <div class="reveal">
+              <span class="section-label">01 / Um uniforme diz muito</span>
+              <h2>Sua equipe.<br /><em>Sua identidade.</em></h2>
+              <p>
+                Do primeiro contato ao dia a dia: a personalização certa
+                fortalece a presença da sua marca em cada detalhe.
+              </p>
+              <a class="btn btn-dark" href="#contato">Quero personalizar ↗</a>
+            </div>
+            <div class="story-media">
+              <img
+                src="assets/camiseta-big.webp"
+                alt="Camiseta branca personalizada com a marca HOOP"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <span class="story-index">01 — 03 / DESLIZE PARA EXPLORAR</span>
+        </section>
+        <section class="story-panel">
+          <div class="container story-layout">
+            <div class="reveal">
+              <span class="section-label">02 / Presença no cotidiano</span>
+              <h2>Um brinde.<br /><em>Mil lembranças.</em></h2>
+              <p>
+                Garrafas e brindes personalizados que acompanham a rotina de
+                quem importa para sua empresa.
+              </p>
+              <a class="btn" href="#contato">Pedir orçamento ↗</a>
+            </div>
+            <div class="story-media">
+              <img
+                src="assets/garrafa-hoop.webp"
+                alt="Garrafa azul personalizada com identidade HOOP"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <span class="story-index">02 — 03 / DESLIZE PARA EXPLORAR</span>
+        </section>
+        <section class="story-panel">
+          <div class="container story-layout">
+            <div class="reveal">
+              <span class="eyebrow">03 / Marca em cada detalhe</span>
+              <h2>Uma marca.<br /><em>Muitas possibilidades.</em></h2>
+              <p>
+                Uniformes, bolsas, canecas, cadernos e acessórios: produtos
+                diferentes, a mesma ideia de fazer sua marca ser vista.
+              </p>
+              <a class="btn btn-dark" href="#personalizacoes"
+                >Ver personalizações ↗</a
+              >
+            </div>
+            <div class="story-media">
+              <img
+                src="assets/colecao-hoop.webp"
+                alt="Coleção ilustrativa com uniformes e brindes personalizados HOOP"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <span class="story-index">03 — 03 / DESLIZE PARA EXPLORAR</span>
+        </section>
+      </div>
+      <section class="about-hoop" id="sobre">
+        <div class="container about-layout">
+          <div class="about-photos reveal">
+            <img
+              src="assets/colecao-hoop.webp"
+              alt="Exemplos de produtos personalizados HOOP"
+              loading="lazy"
+            /><img
+              src="assets/camiseta-hoop.webp"
+              alt="Detalhe de uniforme personalizado HOOP"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-copy reveal">
+            <span class="section-label">04 / Sobre a HOOP</span>
+            <h2>
+              Produtos que representam
+              <span class="text-accent">quem você é.</span>
+            </h2>
+            <p>
+              Na HOOP Brindes e Uniformes, a personalização é o ponto de partida
+              para uma marca ganhar vida fora das telas: na roupa da equipe, nos
+              eventos e nos pequenos gestos do dia a dia.
+            </p>
+            <p>
+              Explore nossas possibilidades e conte o que a sua empresa precisa.
+              Vamos encontrar juntos o formato ideal para sua ideia.
+            </p>
+            <div class="about-tags">
+              <span>Uniformes</span><span>Brindes</span
+              ><span>Personalização</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="showcase" id="personalizacoes">
+        <div class="container">
+          <div class="showcase-head">
+            <div class="reveal">
+              <span class="section-label">05 / Explore a vitrine</span>
+              <h2>
+                Um universo de <span class="text-accent">personalizações.</span>
+              </h2>
+            </div>
+            <p class="reveal">
+              Navegue pelos produtos e descubra como sua marca pode aparecer em
+              cada um deles.
+            </p>
+          </div>
+          <div class="showcase-scroll" id="showcaseScroll">
+            <div
+              class="showcase-stage"
+              id="showcaseStage"
+              data-image-camisetas="assets/camiseta-hoop.webp"
+              data-image-garrafas="assets/garrafa-hoop.webp"
+              data-image-kits="assets/colecao-hoop.webp"
+              data-image-polos="assets/polos-hoop.webp"
+              data-image-copos="assets/copos-hoop.webp"
+              data-image-ecobags="assets/ecobags-hoop.webp"
+              tabindex="0"
+              role="region"
+              aria-roledescription="carrossel"
+              aria-label="Produtos HOOP. Role ou use as setas para explorar."
+            >
+              <span class="showcase-watermark" aria-hidden="true">HOOP</span>
+              <div class="showcase-visual">
+                <img
+                  id="showcaseImage"
+                  src="assets/camiseta-hoop.webp"
+                  alt="Camiseta personalizada HOOP"
+                />
+              </div>
+              <button
+                class="showcase-preview"
+                id="showcasePreview"
+                type="button"
+                aria-label="Ver próximo produto"
+              >
+                <img
+                  id="showcasePreviewImage"
+                  src="assets/garrafa-hoop.webp"
+                  alt=""
+                />
+                <span
+                  >Próximo
+                  <strong id="showcasePreviewTitle">Garrafas.</strong> ↗</span
+                >
+              </button>
+              <div
+                class="showcase-content"
+                aria-live="polite"
+                aria-atomic="true"
+              >
+                <span class="counter" id="showcaseCounter"
+                  >01 / 06 — PERSONALIZAÇÕES</span
+                >
+                <h3 id="showcaseTitle">Camisetas.</h3>
+                <p id="showcaseDescription">
+                  Vista sua marca com peças pensadas para equipes, eventos e
+                  ações promocionais.
+                </p>
+                <a
+                  id="showcaseCTA"
+                  class="text-link"
+                  data-service="Uniformes personalizados"
+                  href="#contato"
+                  >Quero um orçamento ↗</a
+                >
+                <div class="showcase-controls">
+                  <button
+                    id="showcasePrev"
+                    type="button"
+                    aria-label="Produto anterior"
+                  >
+                    ←</button
+                  ><button
+                    id="showcaseNext"
+                    type="button"
+                    aria-label="Próximo produto"
+                  >
+                    →
+                  </button>
+                  <div
+                    class="showcase-dots"
+                    id="showcaseDots"
+                    aria-label="Escolher produto"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="showcase-hint">
+            Role para explorar os produtos ou navegue pelas setas.
+          </p>
+        </div>
+      </section>
+      <section class="metrics-partners" id="parcerias">
+        <div class="container">
+          <div class="metrics-head">
+            <div class="reveal">
+              <span class="section-label">06 / Confiança que se constrói</span>
+              <h2>Marcas e histórias que caminham com a HOOP.</h2>
+            </div>
+            <p class="reveal">
+              Espaço reservado para destacar os resultados reais e empresas
+              atendidas. Confiança se mostra com experiência, projetos e
+              relacionamentos.
+            </p>
+          </div>
+          <div class="metrics-grid reveal">
+            <div class="metric">
+              <strong data-metric="clientes">—</strong
+              ><span>Clientes atendidos</span>
+            </div>
+            <div class="metric">
+              <strong data-metric="anos">—</strong><span>Anos de mercado</span>
+            </div>
+            <div class="metric">
+              <strong data-metric="projetos">—</strong
+              ><span>Projetos entregues</span>
+            </div>
+          </div>
+          <div class="partners-title">Empresas parceiras e clientes</div>
+          <div class="partners-grid reveal">
+            <div class="partner-slot">LOGO PARCEIRO 01</div>
+            <div class="partner-slot">LOGO PARCEIRO 02</div>
+            <div class="partner-slot">LOGO PARCEIRO 03</div>
+            <div class="partner-slot">LOGO PARCEIRO 04</div>
+          </div>
+          <p class="editor-note">
+            Substituir pelos números verdadeiros e logos de clientes/parceiros
+            autorizados. Não publicar métricas fictícias.
+          </p>
+        </div>
+      </section>
+      <section
+        class="feedbacks"
+        id="feedbacks"
+        aria-labelledby="feedbacksTitle"
+      >
+        <div class="container">
+          <div class="feedbacks-heading">
+            <div class="reveal">
+              <span class="section-label">Quem já contou com a HOOP</span>
+              <h2 id="feedbacksTitle">
+                Quem recebe,<br /><span class="text-accent"
+                  >conta a experiência.</span
+                >
+              </h2>
+            </div>
+            <p class="reveal">
+              Cada projeto tem uma história. Aqui, nossos clientes compartilham
+              a deles.
+            </p>
+          </div>
+          <!-- Adicione o caminho de cada foto em data-feedback-image.
+               Exemplo: assets/feedbacks/cliente-01.webp.
+               Use data-feedback-alt para descrever ou transcrever o comentário. -->
+          <div class="feedbacks-grid">
+            <button
+              class="feedback-card reveal"
+              type="button"
+              data-feedback-image=""
+              data-feedback-alt="Comentário de cliente da HOOP"
+              disabled
+            >
+              <span class="feedback-placeholder"
+                ><span aria-hidden="true">“</span
+                ><strong>Depoimento em breve</strong></span
+              >
+              <span class="feedback-expand"
+                >Ampliar comentário <span aria-hidden="true">↗</span></span
+              >
+            </button>
+            <button
+              class="feedback-card reveal"
+              type="button"
+              data-feedback-image=""
+              data-feedback-alt="Comentário de cliente da HOOP"
+              disabled
+            >
+              <span class="feedback-placeholder"
+                ><span aria-hidden="true">“</span
+                ><strong>Depoimento em breve</strong></span
+              >
+              <span class="feedback-expand"
+                >Ampliar comentário <span aria-hidden="true">↗</span></span
+              >
+            </button>
+            <button
+              class="feedback-card reveal"
+              type="button"
+              data-feedback-image=""
+              data-feedback-alt="Comentário de cliente da HOOP"
+              disabled
+            >
+              <span class="feedback-placeholder"
+                ><span aria-hidden="true">“</span
+                ><strong>Depoimento em breve</strong></span
+              >
+              <span class="feedback-expand"
+                >Ampliar comentário <span aria-hidden="true">↗</span></span
+              >
+            </button>
+          </div>
+        </div>
+      </section>
+      <dialog
+        class="feedback-dialog"
+        id="feedbackDialog"
+        aria-label="Comentário de cliente ampliado"
+      >
+        <form method="dialog">
+          <button
+            class="feedback-close"
+            aria-label="Fechar comentário"
+            autofocus
+          >
+            Fechar <span aria-hidden="true">×</span>
+          </button>
+        </form>
+        <img id="feedbackFullImage" alt="" />
+      </dialog>
+      <section class="intro container" id="servicos">
+        <div class="intro-grid">
+          <div class="reveal">
+            <span class="section-label">01 / O que fazemos</span>
+            <h2>
+              <span>Mais do que produto.</span>
+              <span><em>Conexões</em> com</span>
+              <span>a sua marca.</span>
+            </h2>
+          </div>
+          <div class="intro-desc reveal">
+            <p>
+              Da rotina da equipe à lembrança que o cliente leva para casa:
+              criamos soluções personalizadas para sua empresa ser vista,
+              lembrada e reconhecida.
+            </p>
+            <a href="#contato" class="text-link"
+              >Conte o que você precisa
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M7 5h12v12" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="services container" aria-label="Soluções HOOP">
+        <div class="service-grid">
+          <a
+            class="service-card reveal"
+            href="#contato"
+            data-service="Uniformes personalizados"
+            ><div class="card-img"></div>
+            <span class="top-number">/ 01</span>
+            <div class="card-info">
+              <h3>Uniformes<br />personalizados.</h3>
+              <p>
+                Vista sua equipe com uma identidade que representa o seu
+                negócio.
+              </p>
+              <span class="circle-arrow" aria-hidden="true">↗</span>
+            </div></a
+          ><a
+            class="service-card reveal"
+            href="#contato"
+            data-service="Brindes corporativos"
+            ><div class="card-img"></div>
+            <span class="top-number">/ 02</span>
+            <div class="card-info">
+              <h3>Brindes<br />corporativos.</h3>
+              <p>Faça sua marca estar presente nos momentos que importam.</p>
+              <span class="circle-arrow" aria-hidden="true">↗</span>
+            </div></a
+          ><a
+            class="service-card reveal"
+            href="#contato"
+            data-service="Outros produtos personalizados"
+            ><div class="card-img"></div>
+            <span class="top-number">/ 03</span>
+            <div class="card-info">
+              <h3>Projetos<br />sob medida.</h3>
+              <p>
+                Uma ideia específica? Vamos conversar sobre a personalização
+                ideal.
+              </p>
+              <span class="circle-arrow" aria-hidden="true">↗</span>
+            </div></a
+          >
+        </div>
+      </section>
+      <section class="statement" id="diferenciais">
+        <div class="container statement-inner">
+          <div class="reveal">
+            <div class="eyebrow">Não é só sobre estampar</div>
+            <h2>É sobre fazer a sua marca <span>marcar presença.</span></h2>
+          </div>
+          <div class="right reveal">
+            <p>
+              Um uniforme comunica profissionalismo. Um brinde cria lembrança. E
+              uma marca bem representada abre portas para novas conexões.
+            </p>
+            <div class="statement-points">
+              <div><strong>01</strong> Identidade</div>
+              <div><strong>02</strong> Presença</div>
+              <div><strong>03</strong> Reconhecimento</div>
+              <div><strong>04</strong> Conexão</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="process container" id="processo">
+        <div class="section-heading">
+          <div class="reveal">
+            <span class="section-label">02 / Simples assim</span>
+            <h2>Da sua ideia<br />à personalização.</h2>
+          </div>
+          <p class="reveal">
+            Um caminho direto para transformar o que a sua empresa precisa em um
+            pedido de orçamento.
+          </p>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <div class="step-num">01</div>
+            <h3>Conte sua ideia</h3>
+            <p>Preencha o formulário com o produto de seu interesse.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">02</div>
+            <h3>Vamos conversar</h3>
+            <p>
+              Compartilhe detalhes como quantidade, modelo e personalização.
+            </p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">03</div>
+            <h3>Receba a proposta</h3>
+            <p>A equipe avalia seu pedido e retorna com as possibilidades.</p>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">04</div>
+            <h3>Dê vida à marca</h3>
+            <p>Após os alinhamentos, seu projeto segue conforme combinado.</p>
+          </article>
+        </div>
+      </section>
+      <section class="banner">
+        <div class="container">
+          <div class="reveal">
+            <div class="eyebrow">Sua marca merece mais</div>
+            <h2>O próximo projeto<br />pode começar aqui.</h2>
+          </div>
+          <a class="btn btn-dark reveal" href="#contato"
+            >Solicitar orçamento <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+      <section class="contact" id="contato">
+        <div class="container contact-grid">
+          <div class="reveal">
+            <span class="section-label">03 / Vamos conversar?</span>
+            <h2>
+              Conte o que<br />você <span class="text-accent">imagina.</span>
+            </h2>
+            <p class="contact-lead">
+              Preencha seus dados e nos diga o que sua empresa procura. Vamos
+              começar a transformar sua ideia em algo único.
+            </p>
+            <div class="contact-aside">
+              <strong>Quer conhecer mais da HOOP?</strong
+              ><a
+                href="https://www.instagram.com/hoopuniformes/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Acompanhe nosso Instagram ↗</a
+              >
+            </div>
+          </div>
+          <form class="lead-form reveal" id="leadForm" novalidate>
+            <div class="form-title">Solicite seu orçamento</div>
+            <p class="form-sub">
+              Campos com * são obrigatórios. Sem compromisso.
+            </p>
+            <div class="fields">
+              <div class="field">
+                <label for="nome">Seu nome *</label
+                ><input
+                  id="nome"
+                  name="nome"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Como podemos chamar você?"
+                  required
+                  maxlength="100"
+                />
+              </div>
+              <div class="field">
+                <label for="telefone">Telefone / WhatsApp *</label
+                ><input
+                  id="telefone"
+                  name="telefone"
+                  type="tel"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  placeholder="(11) 99999-9999"
+                  required
+                  maxlength="20"
+                />
+              </div>
+              <div class="field full">
+                <label for="empresa">Nome da empresa *</label
+                ><input
+                  id="empresa"
+                  name="empresa"
+                  type="text"
+                  autocomplete="organization"
+                  placeholder="Qual é a sua empresa?"
+                  required
+                  maxlength="120"
+                />
+              </div>
+              <div class="field full">
+                <label for="interesse">O que você deseja? *</label
+                ><select id="interesse" name="interesse" required>
+                  <option value="">Selecione uma opção</option>
+                  <option>Uniformes personalizados</option>
+                  <option>Brindes corporativos</option>
+                  <option>Uniformes e brindes</option>
+                  <option>Outros produtos personalizados</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="detalhes">Conte um pouco mais (opcional)</label
+                ><textarea
+                  id="detalhes"
+                  name="detalhes"
+                  placeholder="Ex.: quantidade aproximada, tipo de produto, prazo desejado..."
+                ></textarea>
+              </div>
+            </div>
+            <label class="check-line"
+              ><input id="consentimento" type="checkbox" required /><span
+                >Concordo em ser contatado(a) pela HOOP para tratar desta
+                solicitação. *
+                <a id="privacyLink" href="#politica-de-privacidade"
+                  >Política de Privacidade</a
+                ></span
+              ></label
+            ><button class="btn form-send" type="submit" id="submitBtn">
+              Enviar solicitação <span aria-hidden="true">↗</span>
+            </button>
+            <p
+              class="form-status"
+              id="formStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-upper">
+          <div>
+            <a href="#topo"
+              ><img
+                src="assets/hoop-logo-dark.png"
+                alt="HOOP Brindes e Uniformes"
+            /></a>
+            <p class="footer-blurb">
+              Uniformes e brindes para levar a identidade da sua empresa cada
+              vez mais longe.
+            </p>
+          </div>
+          <div class="footer-links">
+            <a href="#sobre">Sobre a HOOP</a
+            ><a href="#personalizacoes">Personalizações</a
+            ><a href="#parcerias">Parcerias</a>
+            <a href="#feedbacks">Feedbacks</a><a href="#servicos">Serviços</a
+            ><a href="#processo">Como funciona</a
+            ><a href="#contato">Orçamento</a
+            ><a
+              href="https://www.instagram.com/hoopuniformes/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram ↗</a
+            >
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© <span id="year"></span> HOOP Brindes e Uniformes. Todos os
+            direitos reservados.</span
+          ><a href="#politica-de-privacidade" id="footerPrivacy"
+            >Política de privacidade</a
+          >
+        </div>
+      </div>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
